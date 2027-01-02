@@ -1,99 +1,107 @@
-<!-- AgriConnect Market | Project README -->
+<!-- AgriConnect Market | README -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:0B1220,55:1E293B,100:0F766E&text=AGRICONNECT%20MARKET&fontColor=FFFFFF&fontSize=38&fontAlignY=42&desc=A%20FULL-STACK%20MARKETPLACE%20PLATFORM&descAlignY=66&descSize=13&animation=fadeIn" width="100%" alt="AgriConnect Market banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:355E3B,45:6B8E23,100:D6A84F&height=230&section=header&text=AgriConnect%20Market&fontSize=46&fontColor=FFF8E7&fontAlignY=40&desc=Growing%20connections.%20Bringing%20markets%20closer.&descSize=16&descAlignY=62&animation=fadeIn" width="100%" alt="AgriConnect Market — Growing connections, bringing markets closer"/>
 
-### A direct digital connection between producers and buyers.
+### 🌾 From the field to the marketplace.
 
-A MERN-stack marketplace where sellers can manage product listings and buyers can discover available products, compare details and connect with sellers.
+A MERN-stack agriculture marketplace that helps farmers list their products and gives buyers a simple way to discover products and connect with sellers.
 
 <br/>
 
-<img src="https://img.shields.io/badge/STACK-MERN-0F766E?style=for-the-badge" alt="MERN stack"/>
-<img src="https://img.shields.io/badge/FRONTEND-REACT_19-334155?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19"/>
-<img src="https://img.shields.io/badge/BACKEND-NODE.JS-334155?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js"/>
-<img src="https://img.shields.io/badge/DATABASE-MONGODB-334155?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/MERN-Full%20Stack-355E3B?style=for-the-badge" alt="MERN full stack"/>
+<img src="https://img.shields.io/badge/React-19-557C55?style=for-the-badge&logo=react&logoColor=white" alt="React 19"/>
+<img src="https://img.shields.io/badge/Node.js-Backend-6B8E23?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/MongoDB-Database-8A9A5B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
 
 <br/><br/>
 
-<a href="https://github.com/tandlesanjana/AgriConnect-Market"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="View repository"/></a>
+<a href="https://github.com/tandlesanjana/AgriConnect-Market"><img src="https://img.shields.io/badge/EXPLORE%20THE%20PROJECT-355E3B?style=for-the-badge&logo=github&logoColor=white" alt="Explore the project"/></a>
 
 </div>
 
 ---
 
-## Overview
+## 🌱 About the Project
 
-**AgriConnect Market** is a full-stack marketplace application built to make product discovery and seller-buyer communication more accessible through a single platform.
+**AgriConnect Market** is a full-stack marketplace designed to create a convenient digital space where farmers and buyers can find each other.
 
-The application supports two user roles:
+Farmers and sellers can publish product listings with details such as price, quantity and location. Buyers can explore the marketplace, search for products, apply filters and view seller information to make direct connections.
 
-- **Farmers / Sellers** can register, create product listings and manage the products they have added.
-- **Buyers** can browse available listings, search and filter products, review listing details and find seller contact information.
+The platform brings together two sides of the marketplace:
 
-The project brings together authentication, product management and marketplace browsing in a single MERN application.
+- 👨‍🌾 **Farmers / Sellers** — register, sign in and manage product listings.
+- 🛒 **Buyers** — discover products, browse listing details and connect with sellers.
 
-## Core capabilities
-
-| Module | Functionality |
-|---|---|
-| User accounts | Registration and login for farmer and buyer roles |
-| Seller dashboard | Add, view and remove product listings |
-| Product marketplace | Browse available product listings |
-| Search and filters | Find products by name, location and category |
-| Listing details | View price, quantity, category, location and seller information |
-| Seller contact | View available contact options and UPI details |
-| Authentication | Token-based authentication using JWT |
-
-## User flow
-
-<div align="center">
+## 🍃 What Can You Do?
 
 <table>
 <tr>
-<td align="center" width="25%"><strong>01</strong><br/>Create an account</td>
-<td align="center" width="25%"><strong>02</strong><br/>Publish a listing</td>
-<td align="center" width="25%"><strong>03</strong><br/>Discover products</td>
-<td align="center" width="25%"><strong>04</strong><br/>Connect with sellers</td>
+<td width="50%" valign="top">
+
+### 👨‍🌾 Seller Corner
+
+- Create an account and sign in
+- Add product listings
+- Enter product price and quantity
+- Add category and location details
+- Include available seller and UPI information
+- View and manage listed products
+
+</td>
+<td width="50%" valign="top">
+
+### 🛍️ Buyer Marketplace
+
+- Browse available products
+- Search by product or location
+- Filter listings by category
+- View product information
+- Check price, quantity and seller details
+- Find available ways to contact sellers
+
+</td>
 </tr>
 </table>
 
-</div>
-
-1. Register and sign in as a farmer or buyer.
-2. Sellers add product information, including description, category, price, quantity, location and UPI ID.
-3. Buyers explore the marketplace and browse available listings.
-4. Buyers use search and category filters to narrow their results.
-5. Buyers review listing information and use the available contact option to connect with sellers.
-
-## Technology stack
+## 🚜 How It Works
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/Node.js-20232A?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-20232A?style=flat-square&logo=express&logoColor=white" alt="Express"/>
-<img src="https://img.shields.io/badge/MongoDB-20232A?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-20232A?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS"/>
-<img src="https://img.shields.io/badge/Vite-20232A?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite"/>
-<img src="https://img.shields.io/badge/Axios-20232A?style=flat-square&logo=axios&logoColor=5A29E4" alt="Axios"/>
-<img src="https://img.shields.io/badge/JWT-20232A?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+| 🌾 STEP 01 | 🧺 STEP 02 | 🔎 STEP 03 | 🤝 STEP 04 |
+|:---:|:---:|:---:|:---:|
+| **Register** | **List Products** | **Discover** | **Connect** |
+| Create a farmer or buyer account | Sellers publish product details | Buyers browse, search and filter | Buyers reach out to sellers |
 
 </div>
 
-| Technology | Role |
+1. Users register and sign in with the appropriate account role.
+2. Sellers add products with descriptions, category, price, quantity, location and UPI details.
+3. Buyers explore the marketplace and discover available listings.
+4. Search and category filters help buyers narrow down products.
+5. Buyers review listing details and use the available contact information to connect with sellers.
+
+## 🌻 Technology Garden
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite,nodejs,express,mongodb,js,postman&theme=light" alt="Technologies used in AgriConnect Market"/>
+
+</div>
+
+| Technology | How it is used |
 |---|---|
-| React 19 | Frontend user interface |
+| React 19 | Building the frontend interface |
 | Tailwind CSS | Styling and responsive layouts |
+| Vite | Frontend development and build tooling |
 | Node.js | Backend JavaScript runtime |
 | Express 5 | Server and REST API routes |
 | MongoDB & Mongoose | Data modelling and database operations |
-| JWT & bcryptjs | Authentication and password hashing |
+| JWT & bcryptjs | Token-based authentication and password hashing |
 | Axios | Frontend-to-backend API requests |
-| Vite | Frontend development and build tooling |
 
-## Project structure
+## 🗂️ Project Structure
 
 ```text
 AgriConnect-Market/
@@ -115,7 +123,9 @@ AgriConnect-Market/
 └── README.md
 ```
 
-## Run locally
+## 🪴 Getting Started
+
+Want to explore the project on your own machine? Follow these steps.
 
 ### Prerequisites
 
@@ -131,7 +141,7 @@ cd AgriConnect-Market
 
 ### 2. Install dependencies
 
-Run from the project root:
+Run this from the project root:
 
 ```bash
 npm run install-all
@@ -150,7 +160,7 @@ Use a strong private value for `JWT_SECRET`. Do not commit real credentials or e
 
 ### 4. Start the backend
 
-Open a terminal at the project root:
+From the project root:
 
 ```bash
 npm run server
@@ -166,32 +176,42 @@ npm run client
 
 The frontend is configured to send API requests to `http://localhost:5000/api`.
 
-> **Development environment:** The current server starts an in-memory MongoDB instance using `mongodb-memory-server`. Data stored in this database is temporary and is not intended for persistent production storage.
+> **Development note:** The current server starts an in-memory MongoDB instance using `mongodb-memory-server`. Data stored in this database is temporary and is not intended for persistent production storage.
 
-## Project details
+## 🌿 Project Snapshot
 
 | | |
 |---|---|
-| Project | AgriConnect Market |
-| Type | Academic team project |
-| Architecture | MERN stack |
-| Domain | Agriculture marketplace |
-| Repository | [tandlesanjana/AgriConnect-Market](https://github.com/tandlesanjana/AgriConnect-Market) |
+| **Project** | AgriConnect Market |
+| **Project type** | Academic team project |
+| **Application** | Full-stack marketplace |
+| **Domain** | Agriculture & product discovery |
+| **Architecture** | MERN stack |
+| **Repository** | [tandlesanjana/AgriConnect-Market](https://github.com/tandlesanjana/AgriConnect-Market) |
 
-## Skills and concepts
+## 🌼 My Contribution
 
-React.js · Node.js · Express.js · MongoDB · REST API integration · JWT authentication · CRUD operations · Tailwind CSS · Full-stack application development · Team collaboration
+Contributed to the project as part of the team through:
+
+- Testing key user workflows, including registration, login and marketplace interactions.
+- Identifying issues and sharing observations during testing.
+- Suggesting user-interface improvements to make the application easier to navigate.
+- Participating in team discussions and project reviews.
+
+## 🌾 Concepts Explored
+
+React.js · Node.js · Express.js · MongoDB · REST API integration · JWT authentication · CRUD workflows · Tailwind CSS · Application testing · UI feedback · Team collaboration
 
 ---
 
 <div align="center">
 
-**AgriConnect Market**
+### 🌱 Better connections make stronger marketplaces.
 
-*A marketplace experience built around product discovery and direct connections.*
+**AgriConnect Market** — bringing product discovery and people together.
 
-[Explore the repository](https://github.com/tandlesanjana/AgriConnect-Market)
+<a href="https://github.com/tandlesanjana/AgriConnect-Market"><img src="https://img.shields.io/badge/VIEW%20ON%20GITHUB-355E3B?style=for-the-badge&logo=github&logoColor=white" alt="View on GitHub"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=70&section=footer&color=0:0F766E,100:0B1220" width="100%" alt="Dark teal footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:355E3B,50:6B8E23,100:D6A84F&height=120&section=footer" width="100%" alt="Green and golden decorative footer"/>
 
 </div>
